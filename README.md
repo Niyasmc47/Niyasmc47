@@ -1,9 +1,10 @@
+<!-- Switch hero anytime by changing hero-c.jpg below to hero-a.jpg or hero-b.jpg:
+  hero-a.jpg  — Golden Valley (Munnar, Kerala · LiteraryDP, CC BY-SA 4.0)
+  hero-b.jpg  — Forest Light (NSG Roruper Holz · Dietmar Rabich, CC BY-SA 4.0)
+  hero-c.jpg  — Alpine Horizon (Arang Kel · Harismughal, CC BY-SA 4.0)
+-->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/hero-dark.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero/hero-light.jpg">
-    <img src="./assets/hero/hero-light.jpg" alt="Niyas S — Cybersecurity, Linux and Systems. Lush green alpine meadow and mountain trees photograph in Arang Kel by Harismughal (CC BY-SA 4.0)." width="100%">
-  </picture>
+  <img src="./assets/hero-c.jpg" alt="Niyas S — Cybersecurity, Linux and Systems." width="100%">
 </div>
 
 <p align="center">
