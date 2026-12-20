@@ -1,0 +1,26 @@
+# Local archives, previews, temporary caches, and original source photos
+archive/
+previews/
+assets/photography/
+assets/projects/*.webp
+
+# Local helper scripts & fetched API caches
+scripts/cache_*
+scripts/downloaded_photos.json
+scripts/build_hero_assets.py
+scripts/render_readme_qa.py
+scripts/__pycache__/
+tests/__pycache__/
+*.pyc
+
+# Local-only operational docs & profile backup (kept on disk, not published)
+docs/profile-backup-*.json
+docs/stage0-research.md
+docs/DEPLOYMENT.md
+docs/ROLLBACK.md
+docs/VERIFICATION.md
+docs/DESIGN.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
